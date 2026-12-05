@@ -11,7 +11,7 @@ permalink: /cv/
 ---
 
 ## Objective
-One or two sentences: what you are studying, and what you are looking for next.
+N/A
 
 ---
 
@@ -23,38 +23,28 @@ One or two sentences: what you are studying, and what you are looking for next.
 ---
 
 ## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
+- N/A 
 
 ---
 
 ## Projects
-- **Project title**:  
-  *One line about what it was*  
-  - What you did  
-  - What came of it  
+- N/A
 
 ---
 
 ## Work Experience
-- **Company name, Intern**  
-  Month, Year to Month, Year  
-  - What you worked on  
-  - What came of it  
-
+- N/A
 ---
 
 ## Achievements & Certifications
-- Certification, issuing organization, year  
+- N/A
 
 ---
 
 ## Extracurricular Activities
-- Member of a club or project team  
+- N/A
 
 ---
 
 ## References
-Available upon request.
-
+N/A
