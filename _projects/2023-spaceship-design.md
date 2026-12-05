@@ -7,7 +7,7 @@ technologies:
   - Sheet Metal & Strucutral Reapir
   - Aircraft Electrical and Avionics
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/spaceship-design.jpg
+image: /assets/images/FAA A&P.jpg
 imagealt: Illustration of my Airframe and Powerplant License
 ---
 
