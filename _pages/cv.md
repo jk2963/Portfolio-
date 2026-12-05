@@ -16,9 +16,7 @@ N/A
 ---
 
 ## Education
-- **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
+- N/A
 
 ---
 
