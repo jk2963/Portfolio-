@@ -10,4 +10,4 @@ image: /assets/images/radio-machine-cad.jpg
 imagealt: Comparison of an Automobile System using R134a vs R1234yf
 ---
 
-> Engineering design
+> For this project, I analyzed the changes are required to convert an Automobile Air-Condition System that uses R-134a into R-1234yf. To summarize everything the compressor would have to 14.58% faster and generate 10.52% more power. In addition, the expansion valves need a bigger flow capacity to handle the 33.65% increased in mass flow. Practicality wise, we would also need to use different hardware for compatibility.  
