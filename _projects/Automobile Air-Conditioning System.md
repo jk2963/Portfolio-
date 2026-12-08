@@ -6,10 +6,12 @@ technologies:
   - Thermodynamics Equations
   - R1234yf Property Table
 featured: false   # change to true to always show this project on your home page
-image: ![R-1234yf state table]({{ "/assets/images/Thermodynamics Portfolio 1.jpg" | relative_url }}){: style="width: 100%; max-width: 750px; height: auto;"}
+image: /assets/images/Thermodynamics Portfolio 1.jpg
 imagealt: Comparison of an Automobile System using R134a vs R1234yf
 ---
 ![R134a & R1234yf Comparison Table]({{ "/assets/images/Thermodynamics Portfolio 2.jpg" | relative_url }}){: style="width: 100%; max-width: 700px; height: auto;"}
+
+![R1234yf State Table]({{ "/assets/images/Thermodynamics Portfolio 2.jpg" | relative_url }}){: style="width: 100%; max-width: 700px; height: auto;"}
 
 
 
