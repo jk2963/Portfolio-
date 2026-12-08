@@ -6,7 +6,7 @@ technologies:
   - Thermodynamics Equations
   - R1234yf Property Table
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/Thermodynamics Portfolio.jpg
+image: /assets/images/Thermodynamics Portfolio 1.jpg
 imagealt: Comparison of an Automobile System using R134a vs R1234yf
 ---
 
